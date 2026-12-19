@@ -1,0 +1,14 @@
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+server/.env
+client/.env
+client/.env.*
+!client/.env.example
+
+# Dependencies
+node_modules/
+**/node_modules/
+
